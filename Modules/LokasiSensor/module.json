@@ -1,0 +1,11 @@
+{
+    "name": "LokasiSensor",
+    "alias": "lokasisensor",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\LokasiSensor\\Providers\\LokasiSensorServiceProvider"
+    ],
+    "files": []
+}
